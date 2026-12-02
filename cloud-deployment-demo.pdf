@@ -1,0 +1,290 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Annots [ 4 0 R 16 0 R ]
+/Contents 5 0 R
+/MediaBox [ 0 0 595 842 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057yourgrok\056github\056io\057thumbnail\055frontend\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 327.624 650.6 517.62 665 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+5 0 obj
+[ 14 0 R 15 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 12 0 R
+/F2 8 0 R
+/F2-0 13 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Author (Udhalak Sharma and Keshav Bansal)
+/CreationDate (D\07220261127101151\05305\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261127101151\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Cloud Deployment and Demonstration)
+/Trapped /False
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Length 3005
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 230.486 791 Tm (UCS531: Cloud Computing) Tj T* ET
+BT /F3 20 Tf 24 TL ET
+BT 1 0 0 1 132.22 757 Tm (Cloud Deployment and Demonstration) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 177.338 731 Tm (Cloud-Based File Upload and Processing Pipeline) Tj T* ET
+BT 1 0 0 1 225.188 713 Tm (\(Image Thumbnail Generator\)) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 169.02 39 Tm (Udhalak Sharma \(1024030603\)  |  Keshav Bansal \(1024030601\)) Tj T* ET
+BT /F3 14 Tf 16.8 TL ET
+BT 1 0 0 1 60 676 Tm (1. Deployed Components) Tj T* ET
+q
+1 0 0 1 60 648 cm
+q
+BT 1 0 0 1 0 5 Tm 17 TL /F3 12 Tf 0 0 0 rg (Frontend.) Tj /F2 12 Tf ( GitHub Pages hosts the browser interface at ) Tj (yourgrok.github.io/thumbnail-frontend/) Tj (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 570 cm
+q
+BT 1 0 0 1 0 56 Tm 17 TL /F3 12 Tf 0 0 0 rg (AWS backend.) Tj /F2 12 Tf ( The Lambda Function URL serves upload and status requests in Mumbai) Tj T* (\(ap-south-1\). S3 stores originals under uploads/ and thumbnails under thumbnails/. The SQS) Tj T* (message contains the filename. DynamoDB uses the filename as its string partition key. EC2 runs) Tj T* (the Python worker with boto3 and Pillow.) Tj T* ET
+Q
+Q
+BT /F3 14 Tf 16.8 TL ET
+BT 1 0 0 1 60 549 Tm (2. Live Demonstration) Tj T* ET
+q
+1 0 0 1 60 521 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 5 Tm /F2 12 Tf 17 TL (1. Start the EC2 instance and connect to its terminal. Keep the worker paused for the first upload.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 477 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F2 12 Tf 17 TL -0.133176 Tw (2. Open the frontend, enter the Lambda Function URL and upload a fresh JPEG under about 4 MB.) Tj T* 0 Tw (Wait for Queued.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 433 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F2 12 Tf 17 TL (3. Show the original in S3 and its uploaded status in DynamoDB. The thumbnail appears after the) Tj T* (worker processes the job.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 389 cm
+q
+BT 1 0 0 1 0 22 Tm -0.046933 Tw 17 TL /F2 12 Tf 0 0 0 rg (4. Run ) Tj /F4 12 Tf (python3 worker.py) Tj /F2 12 Tf ( in the EC2 terminal. Show the Processed log line and the browser) Tj T* 0 Tw (switching to Done.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 345 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F2 12 Tf 17 TL (5. Compare the returned thumbnail key with the object under thumbnails/ in S3. Stop the worker) Tj T* (with Ctrl+C and stop the EC2 instance after the demo.) Tj T* ET
+Q
+Q
+BT /F3 14 Tf 16.8 TL ET
+BT 1 0 0 1 60 324 Tm (3. Evidence and Troubleshooting) Tj T* ET
+q
+1 0 0 1 60 279 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F2 12 Tf 17 TL (The deployed API returned done and a thumbnail key for the earlier test upload when checked on) Tj T* (27 November 2026. The project report contains the frontend and API screenshots.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 235 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F2 12 Tf 17 TL (For HTTP 413, choose a smaller image. If a job stays queued, confirm the worker is running and) Tj T* (check its terminal for AWS access or image processing errors.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+15 0 obj
+<<
+/Length 224
+>>
+stream
+q
+0.0 0.0 595 842 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+0.05 0.3 0.65 rg
+0.05 0.3 0.65 RG
+BT
+1 0 0 1 257.3225 697 Tm
+(GitHub repository) Tj
+T*
+ET
+0.5 w
+n
+257.3225 696 m
+337.6775 696 l
+S
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 255.3225 694 339.6775 708 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057yourgrok\057thumbnail\055frontend)
+>>
+/P 3 0 R
+>>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000356 00000 n 
+0000000567 00000 n 
+0000000600 00000 n 
+0000000688 00000 n 
+0000000795 00000 n 
+0000000904 00000 n 
+0000001012 00000 n 
+0000001118 00000 n 
+0000001457 00000 n 
+0000001565 00000 n 
+0000001675 00000 n 
+0000004733 00000 n 
+0000005009 00000 n 
+trailer
+<<
+/Size 17
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <1a3da7b9663343ac9cb651bb32970acd> <1a3da7b9663343ac9cb651bb32970acd> ]
+>>
+startxref
+5228
+%%EOF
